@@ -37,4 +37,16 @@ These narrower sections come from the second held-out cube. The right panel in e
 
 ![Two sections from test volume 2 with dilated U-Net predictions](figures/test2-predictions.png)
 
-The amplitude and mask panels were cropped and relabeled from thesis figures 16 and 38–41. The cover uses panels from figure 40. The architecture and mean-IoU plots were redrawn from the project implementation and reported values. See [third-party notices](../THIRD_PARTY_NOTICES.md) for the data and attribution.
+![Both U-Net variants at ten epochs on matched sections from test volume 2](figures/test2-model-comparison.png)
+
+## How the predictions evolved
+
+![Baseline and dilated predictions for test volume 1 section 99 at two, five, and ten epochs](figures/predictions-by-epoch.png)
+
+The six predictions are from thesis figures 28, 30, 33, 35, 38, and 40. The panel colors are preserved from the thesis. Compare the position and continuity of boundaries across the images.
+
+![Approximate training and validation curves digitized from thesis figure 42](figures/training-loss.png)
+
+The loss data are approximate because they were digitized from the ten-epoch plot in figure 42. The original training logs were unavailable for this plot.
+
+The amplitude, reference-mask, and ten-epoch examples were cropped and relabeled from thesis figures 16 and 38–41. The cover uses panels from figure 40. The architecture and mean-IoU plots were redrawn from the implementation and reported values. See [third-party notices](../THIRD_PARTY_NOTICES.md) for the data and attribution.

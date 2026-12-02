@@ -6,6 +6,8 @@ The seismic amplitudes and reference masks in the figures derive from the **Faci
 - [Benchmark paper](https://doi.org/10.1190/INT-2018-0249.1)
 - [Upstream MIT notice](https://github.com/yalaudah/facies_classification_benchmark/blob/main/LICENSE)
 
+The F3 locator map uses public-domain land polygons from [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/) and the published survey-center coordinate from [TerraNubis / dGB Earth Sciences](https://terranubis.com/datainfo/F3-Demo-2023). The map is a new rendering of the geographic context shown in thesis figure 11.
+
 ## Upstream MIT notice
 
 ```text
