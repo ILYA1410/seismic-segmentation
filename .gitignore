@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+.env
+.env.*
+/data/
+/runs/
+*.npy
+*.npz
+*.h5
+!weights/dilated-unet-10ep.weights.h5
