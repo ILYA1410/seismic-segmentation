@@ -1,6 +1,6 @@
 ![Seismic Segmentation — seismic amplitudes beside a predicted facies mask](docs/figures/cover.png)
 
-**Seismic Segmentation** is a 2024 research project by **Ilia Akhmetshin**. It compares two U-Net variants that turn seismic reflection images into maps of six facies classes. The question was whether wider spatial context at the bottleneck would help the model follow geological boundaries in the Netherlands F3 survey.
+**Seismic Segmentation** is a 2024 research project. It compares two U-Net variants that turn seismic reflection images into maps of six facies classes. The question was whether wider spatial context at the bottleneck would help the model follow geological boundaries in the Netherlands F3 survey.
 
 > **[Method and model design →](docs/method.md)** · **[Data and reproduction →](docs/reproduction.md)** · **[Full results and thesis figure gallery →](docs/results.md)**
 
